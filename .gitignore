@@ -1,0 +1,11 @@
+# Ambiente Virtual
+.venv/
+venv/
+env/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Outros
+.DS_Store
